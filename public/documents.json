@@ -1,0 +1,95 @@
+[
+  {
+    "id": "doc-001",
+    "borrower": "Maria Alvarez",
+    "type": "Closing Disclosure",
+    "uploadedAt": "2026-12-01T14:20:00Z",
+    "fields": [
+      { "id": "f-001-1", "label": "Loan Amount", "value": "$412,000", "confidence": 0.98, "source": "Loan Amount: $412,000.00" },
+      { "id": "f-001-2", "label": "Interest Rate", "value": "6.125%", "confidence": 0.95, "source": "Interest Rate 6.125% Fixed" },
+      { "id": "f-001-3", "label": "Closing Date", "value": "2026-12-20", "confidence": 0.91, "source": "Closing Date: 12/20/2026" },
+      { "id": "f-001-4", "label": "Property Address", "value": "1428 Willow Creek Dr, Plano, TX 75024", "confidence": 0.88, "source": "Property: 1428 Willow Creek Dr., Plano TX 75024" }
+    ]
+  },
+  {
+    "id": "doc-002",
+    "borrower": "James O'Connor",
+    "type": "Title Commitment",
+    "uploadedAt": "2026-12-02T09:05:00Z",
+    "fields": [
+      { "id": "f-002-1", "label": "Vested Owner", "value": "James T. O'Connor and Patricia O'Connor", "confidence": 0.62, "source": "Title vested in James T O Connor and Patricia O Connor, husband and wife" },
+      { "id": "f-002-2", "label": "Effective Date", "value": "2026-11-15", "confidence": 0.93, "source": "Effective Date: November 15, 2026" },
+      { "id": "f-002-3", "label": "Policy Amount", "value": "$530,000", "confidence": 0.97, "source": "Proposed Policy Amount $530,000.00" }
+    ]
+  },
+  {
+    "id": "doc-003",
+    "borrower": "Priya Raman",
+    "type": "Deed",
+    "uploadedAt": "2026-12-03T16:45:00Z",
+    "fields": [
+      { "id": "f-003-1", "label": "Grantor", "value": "Daniel R. Whitfield", "confidence": 0.94, "source": "GRANTOR: Daniel R. Whitfield, a single man" },
+      { "id": "f-003-2", "label": "Grantee", "value": "Priya Raman", "confidence": 0.96, "source": "GRANTEE: Priya Raman, an unmarried woman" },
+      { "id": "f-003-3", "label": "Recording Number", "value": null, "confidence": 0.31, "source": "Recording No. [illegible]" },
+      {
+        "id": "f-003-4",
+        "label": "Legal Description",
+        "value": "Lot 14, Block 6, of Meadowbrook Estates, Phase 2, an addition to the City of Frisco, Collin County, Texas, according to the Map or Plat thereof recorded in Volume 2019, Page 482, of the Plat Records of Collin County, Texas, together with all improvements thereon and all easements, rights-of-way and appurtenances thereto belonging",
+        "confidence": 0.74,
+        "source": "Lot 14, Block 6, Meadowbrook Estates Ph 2, Frisco, Collin County TX, Plat Vol. 2019 Pg. 482..."
+      }
+    ]
+  },
+  {
+    "id": "doc-004",
+    "borrower": "Terrence Hall",
+    "type": "Closing Disclosure",
+    "uploadedAt": "2026-12-04T11:30:00Z",
+    "fields": [
+      { "id": "f-004-1", "label": "Loan Amount", "value": "$289,500", "confidence": 0.99, "source": "Loan Amount $289,500" },
+      { "id": "f-004-2", "label": "Cash to Close", "value": "$18,742.60", "confidence": 0.58, "source": "Cash to Close $18,742.6O" },
+      { "id": "f-004-3", "label": "Loan Term", "value": "30 years", "confidence": 0.97, "source": "Loan Term 30 years" }
+    ]
+  },
+  {
+    "id": "doc-005",
+    "borrower": "Sofia Nguyen",
+    "type": "Title Commitment",
+    "uploadedAt": "2026-12-05T08:15:00Z",
+    "fields": [
+      { "id": "f-005-1", "label": "Vested Owner", "value": "Sofia M. Nguyen", "confidence": 0.92, "source": "Vested in: Sofia M. Nguyen, a married woman as her sole and separate property" },
+      { "id": "f-005-2", "label": "Exception Count", "value": "7", "confidence": 0.85, "source": "Schedule B-II, Exceptions 1 through 7" },
+      { "id": "f-005-3", "label": "Effective Date", "value": "2026-11-28", "confidence": 0.89, "source": "Effective Date: 11/28/2026" }
+    ]
+  },
+  {
+    "id": "doc-006",
+    "borrower": "Calvin Brooks",
+    "type": "Deed",
+    "uploadedAt": "2026-12-08T13:00:00Z",
+    "fields": []
+  },
+  {
+    "id": "doc-007",
+    "borrower": "Hannah Lindqvist",
+    "type": "Closing Disclosure",
+    "uploadedAt": "2026-12-09T10:40:00Z",
+    "fields": [
+      { "id": "f-007-1", "label": "Loan Amount", "value": "$615,000", "confidence": 0.96, "source": "Loan Amount: $615,000" },
+      { "id": "f-007-2", "label": "Interest Rate", "value": "5.875%", "confidence": 0.44, "source": "Interest Rate 5.8?5%" },
+      { "id": "f-007-3", "label": "Monthly Payment", "value": "$3,637.71", "confidence": 0.9, "source": "Principal & Interest $3,637.71" },
+      { "id": "f-007-4", "label": "Closing Date", "value": "2026-12-28", "confidence": 0.93, "source": "Closing Date 12/28/2026" }
+    ]
+  },
+  {
+    "id": "doc-008",
+    "borrower": "Omar Haddad",
+    "type": "Title Commitment",
+    "uploadedAt": "2026-12-10T15:25:00Z",
+    "fields": [
+      { "id": "f-008-1", "label": "Vested Owner", "value": "Omar Haddad Family Trust", "confidence": 0.69, "source": "Title vested in the Omar Haddad Family Trust dated March 3, 2019" },
+      { "id": "f-008-2", "label": "Policy Amount", "value": "$740,000", "confidence": 0.98, "source": "Policy Amount: $740,000.00" },
+      { "id": "f-008-3", "label": "Effective Date", "value": "2026-12-01", "confidence": 0.95, "source": "Effective Date: December 1, 2026" }
+    ]
+  }
+]
